@@ -1,0 +1,31 @@
+{
+  "name": "Aegeansea",
+  "version": "1.2.0",
+  "desc": "Aegeansea 插件集：统一由 index.js 引导注册",
+  "plugins": [
+    {
+      "id": "clockwork",
+      "name": "Clockwork · 定时任务",
+      "dir": "clockwork",
+      "entry": "main.js",
+      "desc": "用户或 AI 设定定时任务，到点/倒计时结束后带可选范围上下文提醒 AI 执行",
+      "enable": true
+    },
+    {
+      "id": "memobook",
+      "name": "Memoribook · 记忆册",
+      "dir": "memobook",
+      "entry": "main.js",
+      "desc": "祂居入口：跳转到主程序「记忆册」页面。插件本体（Python/tools/data）在同级 memoribook/，由 C# 扫描根直接识别（ScanPuzzle / FindPyPluginDir 的根目录已含 Aegeansea），Pedicel 下不再保留副本",
+      "enable": true
+    },
+    {
+      "id": "mindcore",
+      "name": "Mindcore · 心核收藏",
+      "dir": "mindcore",
+      "entry": "main.js",
+      "desc": "汇集 AI 与你的留存：收藏（回复原文快照，原消息删了也还在）+ 画墙（图片，标题由 AI 自己起）；内容默认私有，跨角色需授权",
+      "enable": true
+    }
+  ]
+}

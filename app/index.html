@@ -1,0 +1,51 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chrome Heart</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235b8cff' stroke-width='1.4' stroke-linejoin='round'><path d='M11 2.5L2.5 18M11 2.5l7.5 18.5M11 2.5l8.5 7M2.5 18l16 3M18.5 21l1-11.5'/><path d='M2.5 18l17-8.5' stroke-dasharray='2.5 2.2'/><g fill='%235b8cff' stroke='none'><circle cx='11' cy='2.5' r='1.3'/><circle cx='2.5' cy='18' r='1.3'/><circle cx='18.5' cy='21' r='1.3'/><circle cx='19.5' cy='9.5' r='1.3'/><circle cx='12.9' cy='12.7' r='2'/></g></svg>">
+<link rel="stylesheet" href="css/app.css?v=20261207S">
+<style>
+  /* 启动/重载进度条：页面挂载后自动淡出 */
+  #bootbar { position: fixed; left: 0; top: 0; width: 100%; height: 3px; z-index: 99999; pointer-events: none; overflow: hidden; }
+  #bootbar i { display: block; height: 100%; width: 32%; border-radius: 0 3px 3px 0;
+    background: linear-gradient(90deg, #3f7ff0, #5bd6ff);
+    animation: bootslide 1.05s cubic-bezier(.4,0,.2,1) infinite; }
+  html.dark #bootbar i { background: linear-gradient(90deg, #5b8cff, #7affd8); }
+  @keyframes bootslide { 0% { transform: translateX(-110%); } 100% { transform: translateX(330%); } }
+</style>
+<script>window.__chBootAt = Date.now();</script>
+</head>
+<body>
+<div id="bootbar"><i></i></div>
+<div id="app" v-cloak></div>
+
+<script src="js/vendor/vue.global.prod.js"></script>
+<script src="js/vendor/sql-wasm.js"></script>
+<script src="js/vendor/sql-wasm-inline.js"></script>
+<script src="js/vendor/hls.min.js"></script>
+<script src="js/media-ref.js?v=20261207S"></script>
+<script src="js/util.js?v=20261207S"></script>
+<script src="js/icons.js?v=20261207S"></script>
+<script src="js/ui-enhance.js?v=20261207S"></script>
+<script src="js/db.js?v=20261207S"></script>
+<script src="js/memory.js?v=20261207S"></script>
+<script src="js/vendor/qrcode.js"></script>
+<script src="js/api.js?v=20261207S"></script>
+<script src="js/pcuse.js?v=20261207S"></script>
+<script src="js/pages/chat.js?v=20261207S"></script>
+<script src="js/pages/companions.js?v=20261207S"></script>
+<script src="js/pages/providers.js?v=20261207S"></script>
+<script src="js/pages/market.js?v=20261207S"></script>
+<script src="js/pages/importer.js?v=20261207S"></script>
+<script src="js/pages/dashboard.js?v=20261207S"></script>
+<script src="js/pages/assets.js?v=20261207S"></script>
+<script src="js/pages/settings.js?v=20261207S"></script>
+<script src="js/pages/config.js?v=20261207S"></script>
+<script src="js/pages/memobook.js?v=20261207S"></script>
+<script src="js/pages/cli.js?v=20261207S"></script>
+<script src="js/app.js?v=20261207S"></script>
+<script src="Aegeansea/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+# 运行时数据（绝不入库）
+daily/
+wv2data/
+cache/
+bootlog/
+boot.log
+local-audit.log
+local-roots.txt
+remote.json
+remote-devices.json
+*.db
+*.db-shm
+*.db-wal
+*.sqlite3*
+
+# 用户数据
+Aegeansea/memoribook/data/
+app/Desktop/
+app/update/
+
+# 浏览器 profile / 模型
+synapse-profile/
+Pedicel/*/profile/
+
+# 构建产物
+launcher/build/
+*.exe
+!docs/**
+
+# 临时与编辑器
+__pycache__/
+*.log
+_t*/
+_thumbs/
+.DS_Store
+Thumbs.db
