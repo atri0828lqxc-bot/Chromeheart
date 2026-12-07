@@ -18,7 +18,7 @@ launcher/   C# 宿主源码（AstrWebApp.cs：HttpListener、端口顺延、插�
 app/        前端整包（Vue 3 无构建，index.html + js/css/fonts）
 Aegeansea/  插件集（由 index.js 统一注册）
 puzzle/     用户插件目录（默认停用）
-docs/       插件开发规范（人读版 / AI 版）
+docs/       呆瓜教程（使用指南）+ 插件开发规范（人读版 / AI 版）
 ioc/        图标源文件
 ```
 
@@ -42,7 +42,7 @@ ChromeHeart.exe        # 监听 127.0.0.1:8766，被占用时自动顺延 8767-8
 
 ## 插件开发
 
-看 [`docs/插件开发规范.md`](docs/插件开发规范.md)（人读版，讲机制与坑）；想让 AI 直接照着写，用 [`docs/插件开发规范-AI.md`](docs/插件开发规范-AI.md)。
+先看 [`docs/呆瓜教程.md`](docs/呆瓜教程.md)（15 节使用指南，怎么用 + 怎么运作）。想写插件看 [`docs/插件开发规范.md`](docs/插件开发规范.md)（人读版，讲机制与坑）；想让 AI 直接照着写，用 [`docs/插件开发规范-AI.md`](docs/插件开发规范-AI.md)。
 
 ## License
 
