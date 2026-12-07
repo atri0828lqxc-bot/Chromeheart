@@ -2,7 +2,8 @@
 setlocal
 title ChromeHeart build
 set "HERE=%~dp0"
-set "REF=C:\ChromeHeart"
+rem REF 指向 WebView2 DLL 所在目录；默认用本目录（DLL 已随仓库附带）
+set "REF=%~dp0"
 set "OUT=%HERE%build\ChromeHeart.new.exe"
 
 set "FW=%WINDIR%\Microsoft.NET\Framework64\v4.0.30319"
@@ -17,14 +18,23 @@ echo [1/3] compiling AstrWebApp.cs ...
 if errorlevel 1 goto FAILCOMPILE
 
 echo [2/3] backing up old exe ...
-if exist "%REF%\ChromeHeart.exe" copy /y "%REF%\ChromeHeart.exe" "%REF%\ChromeHeart.exe.bak" >nul
+if not exist "%HERE%..\ChromeHeart.exe" goto SKIPREPLACE
+if exist "%HERE%..\ChromeHeart.exe.bak" del "%HERE%..\ChromeHeart.exe.bak" >nul
+copy /y "%HERE%..\ChromeHeart.exe" "%HERE%..\ChromeHeart.exe.bak" >nul
 
 echo [3/3] replacing exe ...
-copy /y "%OUT%" "%REF%\ChromeHeart.exe" >nul
+copy /y "%OUT%" "%HERE%..\ChromeHeart.exe" >nul
 if errorlevel 1 goto FAILCOPY
+goto DONE
+
+:SKIPREPLACE
+echo [2/3] no ChromeHeart.exe next to repo root - build only (output: %OUT%)
+echo [3/3] skipped.
+
+:DONE
 
 echo.
-echo [ok] done. Start ChromeHeart, then Settings - Remote access - Scan QR.
+echo [ok] done. Put ChromeHeart.new.exe where you want it, and make sure Edge WebView2 Runtime is installed.
 echo.
 pause
 exit /b 0
